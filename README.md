@@ -1,5 +1,5 @@
 A Termux based Tor IP rotator built for cyber security learning, privacy research, authorised penetration testing and network analysis. This tool starts Tor on your Android phone, automatically requests a new Tor identity every few seconds and shows every new IP address in your terminal in real time.
-![Have a look👀](.//Screenshot_2026-05-24-13-26-02-261_com.termux-edit.jpg) 
+![Have a look👀](.//IMG-20261210-WA2265.jpg.) 
 
 ## 📌 About The Tool
 
